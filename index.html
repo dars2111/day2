@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to right, #4c6ef5, #5f9df7);
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        width: 800px;
+        background: #fff;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        font-size: 26px;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #ddd;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+    }
+
+    .input-box {
+        width: 48%;
+    }
+
+    label {
+        font-weight: bold;
+        margin-bottom: 6px;
+        display: block;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+    }
+
+    .gender-box {
+        margin-bottom: 20px;
+    }
+
+    .gender-options {
+        display: flex;
+        gap: 25px;
+        margin-top: 5px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: linear-gradient(to right, #4c6ef5, #364fc7);
+        color: white;
+        font-size: 18px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    small {
+        color: gray;
+        font-size: 12px;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h2>Registration</h2>
+
+<form>
+
+    <div class="row">
+        <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" name="fullname" placeholder="Enter your name" required>
+        </div>
+
+        <div class="input-box">
+            <label>Username</label>
+            <input type="text" name="username" placeholder="Enter your username" required minlength="4">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="input-box">
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="input-box">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="Enter your number" 
+                   pattern="[0-9]{10}" maxlength="10" required>
+            <small>(Enter 10 digit number)</small>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="input-box">
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Enter your password" required minlength="6">
+        </div>
+
+        <div class="input-box">
+            <label>Confirm Password</label>
+            <input type="password" name="cpassword" placeholder="Confirm your password" required minlength="6">
+        </div>
+    </div>
+
+    <div class="gender-box">
+        <label>Gender</label>
+        <div class="gender-options">
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Prefer not to say</label>
+        </div>
+    </div>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
